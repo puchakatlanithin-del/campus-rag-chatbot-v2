@@ -7,7 +7,15 @@ st.write("College gurinchi emaina adugu - fees, courses, hostel, placements!")
 # Campus knowledge base
 DATA = """
 Mohan Babu University - Courses: B.Tech CSE, ECE, EEE, Mechanical, Civil, BBA, MBA, BCA.
-Fees: B.Tech per year 1,50,000. Hostel fees 85,000 per year.
+Fees BTech CSE: 150000 per year.
+Fees BTech ECE: 140000 per year.
+Fees BTech EEE: 130000 per year.
+Fees BBA: 80000 per year.
+Fees MBA: 110000 per year.
+Fees Hostel: 85000 per year.
+Fees Bus Tirupati: 25000 per year.
+Fees Exam: 1500 per semester.
+Fees Scholarship: Merit ki 50 percent discount.
 Hostel: Boys and Girls separate hostels, WiFi, mess available.
 Placements: Average package 5 LPA, Highest 24 LPA. Companies: TCS, Infosys, Wipro, Accenture.
 Library: Open 8 AM to 9 PM, 50000+ books.
